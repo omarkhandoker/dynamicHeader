@@ -1,0 +1,90 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+
+
+
+#navDiv{
+display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 30px;
+  width: 100%;
+  background: #0200246c;
+  backdrop-filter: blur(10px);
+  position: fixed;
+  transition: 0.5s;
+  text-align: center;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 4;
+} 
+
+
+
+#navDiv a{
+  color: white;
+  text-decoration: none;
+  padding: 5px;
+
+}
+
+#logo {
+  font-size: 24px;
+  transition: font-size 0.3s ease;
+}
+
+
+#logo.active {
+  font-size: 20px;
+}
+
+#navDiv #logo span{
+  color: rgb(255, 251, 5);
+}
+
+.NavMenu{
+  height: 300vh;
+}
+
+.home{
+  background-image: url("img/pexels-david-besh-884788.jpg");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  width: 100%;
+  height: 100vh;
+  
+}
+
+.main{
+  display: flex;
+  justify-content:space-between;
+  margin: auto;
+  padding: 150px;
+  align-items: center;
+
+}
+
+.content{
+  background-color: rgba(240, 255, 255, 0.123);
+  padding: 40px 30px;
+  width: 40%;
+  margin-right: 20px;
+  backdrop-filter: blur(10px);
+}
+
+.divImgeMain{
+  width: 360px;
+  height: 680px;
+  
+}
+
+.divImgeMain img{
+  max-width: 100%;
+}
+
